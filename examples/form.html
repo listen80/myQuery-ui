@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>表单 form</title>
+  <link rel="stylesheet" href="../dist/myQueryUI.css" />
+  <script src="https://listen80.github.io/myQuery/dist/myQuery.js"></script>
+  <script src="../dist/myQueryUI.js"></script>
+  <style>body{padding:24px;}</style>
+</head>
+<body>
+  <div id="signup"></div>
+  <pre id="output"></pre>
+
+  <script>
+    $("#signup").myForm({
+      submitText: "注册",
+      fields: [
+        { label: "昵称", name: "nickname", placeholder: "请输入昵称" },
+        { label: "邮箱", name: "email", type: "email", placeholder: "you@example.com" },
+        { label: "简介", name: "bio", type: "textarea", placeholder: "自我介绍" }
+      ],
+      onSubmit: function (values) {
+        $("#output").text(JSON.stringify(values, null, 2));
+      }
+    });
+  </script>
+</body>
+</html>

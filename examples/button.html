@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>按钮 button</title>
+  <link rel="stylesheet" href="../dist/myQueryUI.css" />
+  <script src="https://listen80.github.io/myQuery/dist/myQuery.js"></script>
+  <script src="../dist/myQueryUI.js"></script>
+  <style>body{padding:24px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;}</style>
+</head>
+<body>
+  <div id="default"></div>
+  <div id="primary"></div>
+  <div id="danger"></div>
+  <div id="host"></div>
+
+  <script>
+    $("#default").button({ text: "默认按钮" });
+    $("#primary").button({ text: "主要按钮", type: "primary" });
+    $("#danger").button({ text: "危险按钮", type: "danger" });
+    $("#host").button({
+      text: "点击计数",
+      type: "primary",
+      onClick: function () { console.log("clicked"); }
+    });
+  </script>
+</body>
+</html>

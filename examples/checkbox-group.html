@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>多选框组 checkbox-group</title>
+  <link rel="stylesheet" href="../dist/myQueryUI.css" />
+  <script src="https://listen80.github.io/myQuery/dist/myQuery.js"></script>
+  <script src="../dist/myQueryUI.js"></script>
+  <style>body{padding:24px;}</style>
+</head>
+<body>
+  <div id="fruits"></div>
+  <p>已选：<span id="result"></span></p>
+
+  <script>
+    $("#fruits").checkboxGroup({
+      name: "fruit",
+      options: [
+        { label: "苹果", value: "apple", checked: true },
+        { label: "香蕉", value: "banana" },
+        { label: "樱桃", value: "cherry" },
+        { label: "枣", value: "date" }
+      ],
+      onChange: function (values) {
+        $("#result").text(values.join(", "));
+      }
+    });
+    $("#result").text("apple");
+  </script>
+</body>
+</html>

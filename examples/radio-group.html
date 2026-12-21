@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>单选框组 radio-group</title>
+  <link rel="stylesheet" href="../dist/myQueryUI.css" />
+  <script src="https://listen80.github.io/myQuery/dist/myQuery.js"></script>
+  <script src="../dist/myQueryUI.js"></script>
+  <style>body{padding:24px;}</style>
+</head>
+<body>
+  <div id="size"></div>
+  <p>已选：<span id="result"></span></p>
+
+  <script>
+    $("#size").radioGroup({
+      name: "size",
+      options: [
+        { label: "小", value: "sm" },
+        { label: "中", value: "md", checked: true },
+        { label: "大", value: "lg" }
+      ],
+      onChange: function (value) {
+        $("#result").text(value);
+      }
+    });
+    $("#result").text("md");
+  </script>
+</body>
+</html>

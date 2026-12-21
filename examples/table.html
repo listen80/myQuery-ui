@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>表格 table</title>
+  <link rel="stylesheet" href="../dist/myQueryUI.css" />
+  <script src="https://listen80.github.io/myQuery/dist/myQuery.js"></script>
+  <script src="../dist/myQueryUI.js"></script>
+  <style>body{padding:24px;}</style>
+</head>
+<body>
+  <div id="users"></div>
+
+  <script>
+    $("#users").table({
+      columns: [
+        { key: "name", title: "姓名" },
+        { key: "age", title: "年龄" },
+        { key: "city", title: "城市" }
+      ],
+      data: [
+        { name: "张三", age: 28, city: "长沙" },
+        { name: "李四", age: 32, city: "深圳" },
+        { name: "王五", age: 25, city: "北京" }
+      ]
+    });
+  </script>
+</body>
+</html>

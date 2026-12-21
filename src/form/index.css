@@ -1,0 +1,40 @@
+.my-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 420px;
+}
+
+.my-form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.my-form-label {
+  font-size: 13px;
+  color: #555;
+}
+
+.my-form input,
+.my-form textarea {
+  padding: 8px 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.my-form input:focus,
+.my-form textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+.my-form textarea {
+  min-height: 72px;
+  resize: vertical;
+}
+
+.my-form .my-btn {
+  align-self: flex-start;
+}

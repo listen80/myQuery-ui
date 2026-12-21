@@ -1,0 +1,18 @@
+.my-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.my-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: #333;
+  font-size: 14px;
+}
+
+.my-radio input {
+  accent-color: #1976d2;
+}
