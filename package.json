@@ -1,13 +1,15 @@
 {
-  "name": "myquery",
+  "name": "myquery-ui",
   "version": "1.0.0",
+  "description": "基于 myQuery 的 DOM UI 组件库",
+  "main": "dist/myQueryUI.js",
+  "license": "MIT",
+  "author": "listen80",
   "scripts": {
     "build": "rollup -c --environment NODE_ENV:production",
     "start": "rollup -c --environment NODE_ENV:development -w --sourcemap",
     "lint": "eslint --ext .js -f node_modules/eslint-friendly-formatter ."
   },
-  "main": "dist/myquery.js",
-  "license": "MIT",
   "devDependencies": {
     "@babel/core": "^7.15.8",
     "@babel/eslint-parser": "^7.16.3",
