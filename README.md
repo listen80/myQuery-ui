@@ -2,6 +2,10 @@
 
 基于 [myQuery](https://github.com/listen80/myQuery) 的 DOM UI 组件库，组件以 `$.fn.<name>` 插件形式挂载。
 
+## 预览
+
+<https://listen80.github.io/myQuery-ui/>
+
 ## 引入顺序
 
 示例页先加载 myQuery 核心库，再加载本库的 JS 与 CSS：
