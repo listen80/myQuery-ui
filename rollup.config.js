@@ -23,7 +23,7 @@ const plugins = [
   }),
   scss({
     fileName: 'myQueryUI.css',
-    sourceMap: true,
+    sourceMap: false,
     outputStyle: 'compressed'
   })
 ];
