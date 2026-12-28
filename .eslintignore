@@ -1,1 +1,4 @@
 public/
+dist/
+build/
+node_modules/
